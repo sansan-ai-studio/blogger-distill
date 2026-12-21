@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "博主偷师模板",
+  "type": "object",
+  "required": ["id", "name", "片型", "段落", "数字"],
+  "properties": {
+    "id": {"type": "string"},
+    "name": {"type": "string"},
+    "片型": {"type": "string"},
+    "一句话": {"type": "string"},
+    "人设层": {"type": "object"},
+    "声音": {"type": "array", "items": {"type": "object", "required": ["id"]}},
+    "段落": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["role", "要写什么"]}},
+    "写稿规矩": {"type": "array", "items": {"type": "string"}},
+    "选镜规矩": {"type": "array", "items": {"type": "string"}},
+    "数字": {"type": "object"},
+    "配乐": {"type": "object"},
+    "画面": {"type": "object"},
+    "文案": {"type": "object"},
+    "调性": {"type": "object"},
+    "出处": {"type": "object"}
+  }
+}
